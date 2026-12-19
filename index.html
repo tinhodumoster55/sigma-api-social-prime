@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>API Sigma — SOCIAL PRIME BR</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1f2328}
+h1{color:#6f42c1}h2{margin-top:32px}code{background:#f6f8fa;padding:2px 6px;border-radius:6px;word-break:break-all}
+pre{background:#f6f8fa;padding:16px;border-radius:8px;overflow:auto}
+</style>
+</head>
+<body>
+<h1>API Sigma — SOCIAL PRIME BR</h1>
+<p>Esta é a página da API do painel <strong>Sigma/Starplay</strong>, usada para integrar sistemas externos às operações do painel de forma automatizada.</p>
+<h2>URL base</h2>
+<p><code>https://areadocliente.online/api/reseller-api/v1</code></p>
+<p>Todas as requisições da API são feitas a partir dessa base.</p>
+<h2>Autenticação</h2>
+<p>A autenticação é feita com <strong>Bearer token</strong>. Gere o seu token no painel, na área de <strong>Integrações</strong>, e envie-o no cabeçalho de cada requisição:</p>
+<pre>Authorization: Bearer SEU_TOKEN</pre>
+<p>Guarde o token em local seguro e nunca o compartilhe publicamente.</p>
+<h2>Operações disponíveis</h2>
+<h3>Clientes</h3>
+<ul>
+<li>Criar cliente</li>
+<li>Renovar cliente</li>
+<li>Alterar o pacote do cliente</li>
+<li>Conceder cortesia</li>
+<li>Ressincronizar cliente</li>
+<li>Migrar cliente de servidor</li>
+</ul>
+<h3>Revendedores e créditos</h3>
+<p>Operações para gerenciar revendedores e os créditos utilizados nas operações do painel.</p>
+<h3>Cupons</h3>
+<p>Operações para gerenciar cupons.</p>
+<h3>Pacotes</h3>
+<p>Consulta e gerenciamento dos pacotes disponíveis.</p>
+<h3>Servidores</h3>
+<p>Consulta e gerenciamento dos servidores disponíveis.</p>
+<h3>Relatórios</h3>
+<p>Consulta de relatórios das operações realizadas.</p>
+<h3>Webhooks</h3>
+<p>Configuração de webhooks para receber notificações de eventos do painel no seu sistema.</p>
+</body>
+</html>
